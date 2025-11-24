@@ -1,0 +1,12 @@
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Domain\bin\Debug\net6.0\Directorio.Domain.deps.json
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Domain\bin\Debug\net6.0\Directorio.Domain.dll
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Domain\bin\Debug\net6.0\Directorio.Domain.pdb
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Domain\obj\Debug\net6.0\Directorio.Domain.csproj.AssemblyReference.cache
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Domain\obj\Debug\net6.0\Directorio.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Domain\obj\Debug\net6.0\Directorio.Domain.AssemblyInfoInputs.cache
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Domain\obj\Debug\net6.0\Directorio.Domain.AssemblyInfo.cs
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Domain\obj\Debug\net6.0\Directorio.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Domain\obj\Debug\net6.0\Directorio.Domain.dll
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Domain\obj\Debug\net6.0\refint\Directorio.Domain.dll
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Domain\obj\Debug\net6.0\Directorio.Domain.pdb
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Domain\obj\Debug\net6.0\ref\Directorio.Domain.dll

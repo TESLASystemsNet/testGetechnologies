@@ -1,0 +1,17 @@
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Infrastructure\bin\Debug\net6.0\Directorio.Infrastructure.deps.json
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Infrastructure\bin\Debug\net6.0\Directorio.Infrastructure.dll
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Infrastructure\bin\Debug\net6.0\Directorio.Infrastructure.pdb
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Infrastructure\bin\Debug\net6.0\Directorio.Domain.dll
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Infrastructure\bin\Debug\net6.0\Directorio.Domain.pdb
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Infrastructure\obj\Debug\net6.0\Directorio.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Infrastructure\obj\Debug\net6.0\Directorio.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Infrastructure\obj\Debug\net6.0\Directorio.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Infrastructure\obj\Debug\net6.0\Directorio.Infrastructure.AssemblyInfo.cs
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Infrastructure\obj\Debug\net6.0\Directorio.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Infrastructure\obj\Debug\net6.0\Directorio.Infrastructure.csproj.CopyComplete
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Infrastructure\obj\Debug\net6.0\Directorio.Infrastructure.dll
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Infrastructure\obj\Debug\net6.0\refint\Directorio.Infrastructure.dll
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Infrastructure\obj\Debug\net6.0\Directorio.Infrastructure.pdb
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Infrastructure\obj\Debug\net6.0\ref\Directorio.Infrastructure.dll
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Infrastructure\bin\Debug\net6.0\Directorio.Infrastructure.runtimeconfig.json
+C:\Users\Fidel\Documents\EXCALIBUR\getechnologies\Test\Directorio.Infrastructure\obj\Debug\net6.0\Directorio.Infrastructure.genruntimeconfig.cache
